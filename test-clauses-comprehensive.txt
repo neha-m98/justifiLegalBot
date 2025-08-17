@@ -1,0 +1,103 @@
+# JustiFi Legal AI Assistant - Comprehensive Test Clauses
+# ======================================================
+# Copy and paste these clauses into the frontend UI at http://localhost:3000
+
+## 🚀 QUICK START - Simple Test Clauses
+
+### 1. Basic Jurisdiction Clause
+This agreement shall be governed by and construed in accordance with the laws of the State of New York, without regard to its conflict of law principles.
+
+### 2. Simple Force Majeure Clause
+Neither party shall be liable for any failure or delay in performance under this Agreement due to circumstances beyond such party's reasonable control, including but not limited to acts of God, war, terrorism, riots, fire, natural disaster, or government action.
+
+### 3. Basic Non-Disclosure Agreement
+The Receiving Party agrees to hold the Confidential Information in strict confidence and not to disclose such information to any third party without the prior written consent of the Disclosing Party.
+
+## 📖 EXPLAIN MODE - Test Clauses
+
+### 4. Complex Indemnification Clause
+Party A shall indemnify, defend, and hold harmless Party B from and against any and all claims, damages, losses, costs, and expenses (including reasonable attorneys' fees) arising out of or relating to any breach of this Agreement by Party A or any negligent or intentional acts or omissions of Party A, its employees, agents, or subcontractors, provided that Party B gives Party A prompt written notice of any such claim and cooperates with Party A in the defense thereof.
+
+### 5. Intellectual Property Assignment
+All intellectual property rights, including but not limited to patents, copyrights, trademarks, trade secrets, and know-how, created, developed, or reduced to practice by either party in connection with this Agreement shall remain the exclusive property of the creating party, provided that any derivative works or improvements based on the other party's pre-existing intellectual property shall be jointly owned, and each party hereby grants to the other party a non-exclusive, royalty-free license to use such jointly owned intellectual property for the purposes contemplated by this Agreement.
+
+### 6. Termination for Cause
+Either party may terminate this Agreement immediately upon written notice to the other party if the other party materially breaches any provision of this Agreement and fails to cure such breach within thirty (30) days after receiving written notice thereof, or if the other party becomes insolvent, files for bankruptcy, or has a receiver appointed for its assets.
+
+## 📋 SUMMARIZE MODE - Test Clauses
+
+### 7. Service Level Agreement (SLA)
+The Service Provider shall maintain a minimum uptime of 99.9% during business hours (Monday through Friday, 9:00 AM to 6:00 PM EST). In the event of downtime exceeding 0.1% of scheduled uptime, the Service Provider shall provide a credit equal to 1% of the monthly service fee for each hour of downtime, up to a maximum of 50% of the monthly fee. The Service Provider shall provide 24/7 monitoring and shall notify the Client within 15 minutes of any service interruption. Scheduled maintenance shall be performed during off-peak hours with at least 48 hours advance notice.
+
+### 8. Payment Terms and Late Fees
+Payment shall be due within thirty (30) days of receipt of invoice. Late payments shall incur interest at the rate of 1.5% per month or the maximum rate permitted by law, whichever is less. All payments shall be made in U.S. dollars by wire transfer to the account specified in the invoice. In the event of non-payment, the Service Provider reserves the right to suspend services and charge a reinstatement fee of $250.00. All fees are non-refundable except as expressly provided in this Agreement.
+
+### 9. Data Protection and Privacy
+The parties shall comply with all applicable data protection laws and regulations, including but not limited to GDPR, CCPA, and HIPAA. Personal data shall be processed only for the purposes specified in this Agreement and shall be protected using appropriate technical and organizational measures. The Service Provider shall implement encryption for data in transit and at rest, conduct regular security audits, and provide data breach notification within 72 hours of discovery. Data retention shall not exceed the period necessary for the purposes for which the data was collected.
+
+## ⚠️ RISK ANALYSIS MODE - Test Clauses
+
+### 10. Broad Liability Limitation
+In no event shall either party be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of profits, data, or use, arising out of or relating to this Agreement, even if advised of the possibility of such damages. The total liability of either party for any claims arising out of or relating to this Agreement shall not exceed the amount paid by the Client to the Service Provider in the twelve (12) months preceding the claim.
+
+### 11. High-Risk Indemnification
+Party A shall indemnify, defend, and hold harmless Party B from and against any and all claims, damages, losses, costs, and expenses (including reasonable attorneys' fees) arising out of or relating to any breach of this Agreement by Party A or any negligent or intentional acts or omissions of Party A, its employees, agents, or subcontractors, regardless of whether such claims are based on contract, tort, strict liability, or any other legal theory, and regardless of whether Party A was advised of the possibility of such damages.
+
+### 12. Unilateral Termination
+The Service Provider may terminate this Agreement at any time for convenience upon thirty (30) days written notice to the Client. Upon termination, the Client shall immediately cease all use of the services and return or destroy all confidential information. The Service Provider shall have no liability to the Client for any damages arising from such termination, and the Client shall not be entitled to any refund of prepaid fees.
+
+## ❓ FAQ MODE - Test Clauses
+
+### 13. Software License Agreement
+This software is licensed, not sold. The Licensee may install and use one copy of the software on a single computer for personal or business use. The Licensee may make one backup copy of the software for archival purposes. The Licensee may not copy, modify, distribute, sell, or lease any part of the software. The Licensee may not reverse engineer, decompile, or disassemble the software. The license terminates automatically if the Licensee fails to comply with any of its terms and conditions.
+
+### 14. Employment Agreement
+The Employee shall devote full time and attention to the performance of duties assigned by the Employer. The Employee shall not engage in any other business activity without the prior written consent of the Employer. The Employee shall maintain the confidentiality of all proprietary information and shall not disclose such information to any third party during or after employment. The Employee shall assign to the Employer all intellectual property created during employment. This agreement may be terminated by either party with thirty (30) days written notice.
+
+### 15. Real Estate Lease
+The Tenant shall pay rent of $2,500 per month on the first day of each month. The Tenant shall maintain the premises in good condition and shall not make any alterations without written consent. The Tenant shall not sublet or assign the lease without written consent. The Landlord shall provide heat, water, and electricity. The Tenant shall pay for all other utilities. The lease term is twelve (12) months beginning January 1, 2024. Either party may terminate with sixty (60) days written notice.
+
+## 🔍 VECTOR SEARCH - Test Clauses (Similar Concepts)
+
+### 16. Hold Harmless Clause
+Party A shall hold harmless and indemnify Party B against any claims arising from Party A's performance under this Agreement.
+
+### 17. Damage Waiver Clause
+Neither party shall be responsible for any consequential damages resulting from the performance or non-performance of this Agreement.
+
+### 18. Confidentiality Obligation
+The parties agree to maintain the confidentiality of all proprietary information shared between them.
+
+## 🎯 TESTING INSTRUCTIONS
+
+### Frontend Testing Steps:
+1. Open http://localhost:3000
+2. Select analysis mode (Explain/Summarize/Risk Analysis/FAQ)
+3. Toggle Vector Search on/off
+4. Copy and paste any clause from above
+5. Click "🚀" to analyze
+6. Check response quality and similar clauses (if vector search enabled)
+
+### Test Different Scenarios:
+- **Simple clauses** (1-3): Test basic understanding
+- **Complex clauses** (4-6): Test detailed analysis
+- **Long clauses** (7-9): Test summarization capabilities
+- **High-risk clauses** (10-12): Test risk detection
+- **FAQ clauses** (13-15): Test question generation
+- **Similar clauses** (16-18): Test vector search functionality
+
+### Expected Results:
+- **Explain Mode**: Simple breakdown with examples
+- **Summarize Mode**: Key points and obligations
+- **Risk Analysis**: Risk levels and recommendations
+- **FAQ Mode**: Q&A pairs about the clause
+- **Vector Search**: Similar clauses with similarity scores
+
+## 🚀 READY TO TEST!
+Your JustiFi Legal AI Assistant is running at:
+- Frontend: http://localhost:3000
+- Node 1: http://localhost:8080
+- Node 2: http://localhost:8081
+
+Happy testing! 🎉
+

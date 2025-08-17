@@ -1,0 +1,226 @@
+# JustiFi Legal AI Assistant - Test Clauses & Commands
+# ===================================================
+
+## 🚀 QUICK START - Test All Modes
+# Run these commands to test the backend API
+
+## 📖 1. EXPLAIN MODE TESTS
+# ========================
+
+# Explain - WITHOUT Vector Search
+curl -X POST http://localhost:8080/analyze-clause-enhanced \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "This agreement shall be governed by and construed in accordance with the laws of the State of New York, without regard to its conflict of law principles.",
+    "functionality": "explain"
+  }'
+
+# Explain - WITH Vector Search
+curl -X POST http://localhost:8080/analyze-clause-enhanced \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "This agreement shall be governed by and construed in accordance with the laws of the State of New York, without regard to its conflict of law principles.",
+    "functionality": "explain"
+  }'
+
+## 📋 2. SUMMARIZE MODE TESTS
+# ==========================
+
+# Summarize - WITHOUT Vector Search
+curl -X POST http://localhost:8080/analyze-clause-enhanced \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "The Service Provider shall maintain a minimum uptime of 99.9% during business hours (Monday through Friday, 9:00 AM to 6:00 PM EST). In the event of downtime exceeding 0.1% of scheduled uptime, the Service Provider shall provide a credit equal to 1% of the monthly service fee for each hour of downtime, up to a maximum of 50% of the monthly fee.",
+    "functionality": "summarize"
+  }'
+
+# Summarize - WITH Vector Search
+curl -X POST http://localhost:8080/analyze-clause-enhanced \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "The Service Provider shall maintain a minimum uptime of 99.9% during business hours (Monday through Friday, 9:00 AM to 6:00 PM EST). In the event of downtime exceeding 0.1% of scheduled uptime, the Service Provider shall provide a credit equal to 1% of the monthly service fee for each hour of downtime, up to a maximum of 50% of the monthly fee.",
+    "functionality": "summarize"
+  }'
+
+## ⚠️ 3. RISK ANALYSIS MODE TESTS
+# ===============================
+
+# Risk Analysis - WITHOUT Vector Search
+curl -X POST http://localhost:8080/analyze-clause-enhanced \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "In no event shall either party be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of profits, data, or use, arising out of or relating to this Agreement, even if advised of the possibility of such damages.",
+    "functionality": "risk-detect"
+  }'
+
+# Risk Analysis - WITH Vector Search
+curl -X POST http://localhost:8080/analyze-clause-enhanced \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "In no event shall either party be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of profits, data, or use, arising out of or relating to this Agreement, even if advised of the possibility of such damages.",
+    "functionality": "risk-detect"
+  }'
+
+## ❓ 4. FAQ MODE TESTS
+# ====================
+
+# FAQ Generation - WITHOUT Vector Search
+curl -X POST http://localhost:8080/analyze-clause-enhanced \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "Payment shall be due within thirty (30) days of receipt of invoice. Late payments shall incur interest at the rate of 1.5% per month or the maximum rate permitted by law, whichever is less. All payments shall be made in U.S. dollars by wire transfer to the account specified in the invoice.",
+    "functionality": "faq"
+  }'
+
+# FAQ Generation - WITH Vector Search
+curl -X POST http://localhost:8080/analyze-clause-enhanced \
+  -H "Content-Type: application/json" \
+  -d '{
+    "query": "Payment shall be due within thirty (30) days of receipt of invoice. Late payments shall incur interest at the rate of 1.5% per month or the maximum rate permitted by law, whichever is less. All payments shall be made in U.S. dollars by wire transfer to the account specified in the invoice.",
+    "functionality": "faq"
+  }'
+
+## 🗣️ 5. GENERAL CONVERSATION TESTS
+# =================================
+
+# General Chat - Hello
+curl -X POST http://localhost:8080/chat \
+  -H "Content-Type: application/json" \
+  -d '{"query": "hello"}'
+
+# General Chat - What Time
+curl -X POST http://localhost:8080/chat \
+  -H "Content-Type: application/json" \
+  -d '{"query": "what time is it"}'
+
+# General Chat - Help
+curl -X POST http://localhost:8080/chat \
+  -H "Content-Type: application/json" \
+  -d '{"query": "what can you do"}'
+
+## 🎯 PLAIN TEXT CLAUSES FOR UI TESTING
+# =====================================
+# Copy and paste these into the frontend UI at http://localhost:3000
+
+### 📖 EXPLAIN MODE - Test Clauses:
+
+1. **Jurisdiction Clause:**
+This agreement shall be governed by and construed in accordance with the laws of the State of New York, without regard to its conflict of law principles.
+
+2. **Force Majeure Clause:**
+Neither party shall be liable for any failure or delay in performance under this Agreement due to circumstances beyond such party's reasonable control, including but not limited to acts of God, war, terrorism, riots, fire, natural disaster, or government action.
+
+3. **Non-Disclosure Agreement:**
+The Receiving Party agrees to hold the Confidential Information in strict confidence and not to disclose such information to any third party without the prior written consent of the Disclosing Party.
+
+4. **Termination Clause:**
+Either party may terminate this Agreement upon thirty (30) days written notice to the other party. Upon termination, all rights and obligations shall cease, except for those provisions that by their nature survive termination.
+
+### 📋 SUMMARIZE MODE - Test Clauses:
+
+5. **Service Level Agreement:**
+The Service Provider shall maintain a minimum uptime of 99.9% during business hours (Monday through Friday, 9:00 AM to 6:00 PM EST). In the event of downtime exceeding 0.1% of scheduled uptime, the Service Provider shall provide a credit equal to 1% of the monthly service fee for each hour of downtime, up to a maximum of 50% of the monthly fee.
+
+6. **Intellectual Property Clause:**
+All intellectual property rights, including but not limited to patents, copyrights, trademarks, trade secrets, and know-how, created, developed, or reduced to practice by either party in connection with this Agreement shall remain the exclusive property of the creating party, provided that any derivative works or improvements based on the other party's pre-existing intellectual property shall be jointly owned.
+
+### ⚠️ RISK ANALYSIS MODE - Test Clauses:
+
+7. **Liability Limitation:**
+In no event shall either party be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of profits, data, or use, arising out of or relating to this Agreement, even if advised of the possibility of such damages.
+
+8. **Indemnification Clause:**
+Party A shall indemnify, defend, and hold harmless Party B from and against any and all claims, damages, losses, costs, and expenses (including reasonable attorneys' fees) arising out of or relating to any breach of this Agreement by Party A or any negligent or intentional acts or omissions of Party A.
+
+### ❓ FAQ MODE - Test Clauses:
+
+9. **Payment Terms:**
+Payment shall be due within thirty (30) days of receipt of invoice. Late payments shall incur interest at the rate of 1.5% per month or the maximum rate permitted by law, whichever is less. All payments shall be made in U.S. dollars by wire transfer to the account specified in the invoice.
+
+10. **Data Protection:**
+The parties shall comply with all applicable data protection laws and regulations, including but not limited to GDPR, CCPA, and HIPAA. Personal data shall be processed only for the purposes specified in this Agreement and shall be protected using appropriate technical and organizational measures.
+
+## 🔧 TESTING INSTRUCTIONS
+# ========================
+
+### Backend API Testing:
+1. Copy any curl command above
+2. Run in terminal
+3. Check response for proper formatting and content
+
+### Frontend UI Testing:
+1. Open http://localhost:3000
+2. Select analysis mode (Explain/Summarize/Risk Analysis/FAQ)
+3. Toggle Vector Search on/off
+4. Paste any plain text clause from above
+5. Click "🚀" to analyze
+6. Check response formatting and similar clauses (if vector search enabled)
+
+### Quick Actions Testing:
+- Click "👋 Say Hello"
+- Click "⏰ What Time?"
+- Click "❓ What Can You Do?"
+- Click "🙏 Thank You"
+
+### Vector Search Testing:
+- Enable "🔍 Vector Search" toggle
+- Analyze any clause
+- Check for "Similar Clauses Found" section in response
+
+## 📊 EXPECTED RESULTS
+# ====================
+
+### Explain Mode:
+- Simple breakdown of legal language
+- Plain English explanation
+- Key terms highlighted
+
+### Summarize Mode:
+- Bullet points of key obligations
+- Main requirements extracted
+- Concise overview
+
+### Risk Analysis Mode:
+- Risk levels (🔴 High, 🟡 Medium, ⚪ Low)
+- Potential issues identified
+- Recommendations provided
+
+### FAQ Mode:
+- Q1: [Question about the clause]
+- A1: [Answer to the question]
+- Multiple Q&A pairs generated
+
+### Vector Search:
+- Similar clauses found in database
+- Similarity percentages shown
+- Relevant clause excerpts displayed
+
+## 🎯 COMPREHENSIVE TESTING CHECKLIST
+# ===================================
+
+□ Test all 4 modes (Explain, Summarize, Risk Analysis, FAQ)
+□ Test with Vector Search enabled
+□ Test with Vector Search disabled
+□ Test general conversation endpoints
+□ Test UI responsiveness
+□ Test error handling (invalid JSON, server errors)
+□ Test long clauses (>500 words)
+□ Test short clauses (<50 words)
+□ Test clauses with technical jargon
+□ Test clauses with multiple legal concepts
+□ Verify CORS headers in responses
+□ Check response formatting and styling
+□ Test quick action buttons
+□ Test sidebar functionality
+□ Verify timestamp display
+□ Check loading animations
+□ Test keyboard shortcuts (Enter to send)
+□ Verify mobile responsiveness
+
+## 🚀 READY TO TEST!
+# ==================
+# Your JustiFi Legal AI Assistant is running at:
+# Frontend: http://localhost:3000
+# Backend: http://localhost:8080
+# 
+# Happy testing! 🎉

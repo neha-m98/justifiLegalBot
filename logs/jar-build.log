@@ -1,0 +1,185 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/opt/homebrew/Cellar/maven/3.9.11/libexec/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.justifi:legal-assistant-bot:jar:1.0-SNAPSHOT
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: ch.qos.logback:logback-classic:jar -> duplicate declaration of version 1.4.11 @ line 71, column 13
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] ------------------< com.justifi:legal-assistant-bot >-------------------
+[INFO] Building legal-assistant-bot 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ legal-assistant-bot ---
+[INFO] Deleting /Users/nehamanjunath/Downloads/finalProject 4/justifi/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ legal-assistant-bot ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 6 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ legal-assistant-bot ---
+[INFO] Recompiling the module because of changed source code.
+[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[INFO] Compiling 16 source files with javac [debug target 17] to target/classes
+[WARNING] location of system modules is not set in conjunction with -source 17
+  not setting the location of system modules may lead to class files that cannot run on JDK 17
+    --release 17 is recommended instead of -source 17 -target 17 because it sets the location of system modules automatically
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ legal-assistant-bot ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] skip non existing resourceDirectory /Users/nehamanjunath/Downloads/finalProject 4/justifi/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ legal-assistant-bot ---
+[INFO] Recompiling the module because of changed dependency.
+[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[INFO] Compiling 2 source files with javac [debug target 17] to target/test-classes
+[WARNING] location of system modules is not set in conjunction with -source 17
+  not setting the location of system modules may lead to class files that cannot run on JDK 17
+    --release 17 is recommended instead of -source 17 -target 17 because it sets the location of system modules automatically
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ legal-assistant-bot ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ legal-assistant-bot ---
+[INFO] Building jar: /Users/nehamanjunath/Downloads/finalProject 4/justifi/target/legal-assistant-bot-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- shade:3.4.1:shade (default) @ legal-assistant-bot ---
+[INFO] Including com.typesafe.akka:akka-actor-typed_2.13:jar:2.8.4 in the shaded jar.
+[INFO] Including org.scala-lang:scala-library:jar:2.13.11 in the shaded jar.
+[INFO] Including com.typesafe.akka:akka-actor_2.13:jar:2.8.4 in the shaded jar.
+[INFO] Including com.typesafe:config:jar:1.4.2 in the shaded jar.
+[INFO] Including org.scala-lang.modules:scala-java8-compat_2.13:jar:1.0.0 in the shaded jar.
+[INFO] Including com.typesafe.akka:akka-slf4j_2.13:jar:2.8.4 in the shaded jar.
+[INFO] Including com.typesafe.akka:akka-cluster-typed_2.13:jar:2.8.4 in the shaded jar.
+[INFO] Including com.typesafe.akka:akka-cluster_2.13:jar:2.8.4 in the shaded jar.
+[INFO] Including com.typesafe.akka:akka-remote_2.13:jar:2.8.4 in the shaded jar.
+[INFO] Including com.typesafe.akka:akka-pki_2.13:jar:2.8.4 in the shaded jar.
+[INFO] Including com.hierynomus:asn-one:jar:0.6.0 in the shaded jar.
+[INFO] Including org.agrona:agrona:jar:1.17.1 in the shaded jar.
+[INFO] Including com.typesafe.akka:akka-coordination_2.13:jar:2.8.4 in the shaded jar.
+[INFO] Including com.typesafe.akka:akka-cluster-tools_2.13:jar:2.8.4 in the shaded jar.
+[INFO] Including com.typesafe.akka:akka-distributed-data_2.13:jar:2.8.4 in the shaded jar.
+[INFO] Including org.lmdbjava:lmdbjava:jar:0.8.3 in the shaded jar.
+[INFO] Including com.github.jnr:jnr-constants:jar:0.10.4 in the shaded jar.
+[INFO] Including com.github.jnr:jnr-ffi:jar:2.2.13 in the shaded jar.
+[INFO] Including com.github.jnr:jffi:jar:1.3.10 in the shaded jar.
+[INFO] Including com.github.jnr:jffi:jar:native:1.3.10 in the shaded jar.
+[INFO] Including org.ow2.asm:asm:jar:9.2 in the shaded jar.
+[INFO] Including org.ow2.asm:asm-commons:jar:9.2 in the shaded jar.
+[INFO] Including org.ow2.asm:asm-analysis:jar:9.2 in the shaded jar.
+[INFO] Including org.ow2.asm:asm-tree:jar:9.2 in the shaded jar.
+[INFO] Including org.ow2.asm:asm-util:jar:9.2 in the shaded jar.
+[INFO] Including com.github.jnr:jnr-a64asm:jar:1.0.0 in the shaded jar.
+[INFO] Including com.github.jnr:jnr-x86asm:jar:1.0.2 in the shaded jar.
+[INFO] Including com.typesafe.akka:akka-http_2.13:jar:10.5.2 in the shaded jar.
+[INFO] Including com.typesafe.akka:akka-http-core_2.13:jar:10.5.2 in the shaded jar.
+[INFO] Including com.typesafe.akka:akka-parsing_2.13:jar:10.5.2 in the shaded jar.
+[INFO] Including com.typesafe.akka:akka-stream_2.13:jar:2.8.4 in the shaded jar.
+[INFO] Including com.typesafe.akka:akka-protobuf-v3_2.13:jar:2.8.4 in the shaded jar.
+[INFO] Including org.reactivestreams:reactive-streams:jar:1.0.4 in the shaded jar.
+[INFO] Including com.typesafe:ssl-config-core_2.13:jar:0.6.1 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-databind:jar:2.16.0 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-annotations:jar:2.16.0 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-core:jar:2.16.0 in the shaded jar.
+[INFO] Including ch.qos.logback:logback-classic:jar:1.4.11 in the shaded jar.
+[INFO] Including ch.qos.logback:logback-core:jar:1.4.11 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:2.0.9 in the shaded jar.
+[INFO] Including io.github.cdimascio:dotenv-java:jar:3.0.0 in the shaded jar.
+[INFO] Including org.apache.httpcomponents.client5:httpclient5:jar:5.2.1 in the shaded jar.
+[INFO] Including org.apache.httpcomponents.core5:httpcore5:jar:5.2 in the shaded jar.
+[INFO] Including org.apache.httpcomponents.core5:httpcore5-h2:jar:5.2 in the shaded jar.
+[INFO] Including org.apache.httpcomponents.client5:httpclient5-fluent:jar:5.2.1 in the shaded jar.
+[INFO] Including io.qdrant:client:jar:1.7.0 in the shaded jar.
+[INFO] Including io.grpc:grpc-services:jar:1.59.0 in the shaded jar.
+[INFO] Including io.grpc:grpc-util:jar:1.59.0 in the shaded jar.
+[INFO] Including com.google.protobuf:protobuf-java-util:jar:3.24.0 in the shaded jar.
+[INFO] Including com.google.j2objc:j2objc-annotations:jar:2.8 in the shaded jar.
+[INFO] Including com.google.code.gson:gson:jar:2.10.1 in the shaded jar.
+[INFO] Including com.google.guava:guava:jar:30.1-jre in the shaded jar.
+[INFO] Including com.google.guava:failureaccess:jar:1.0.1 in the shaded jar.
+[INFO] Including com.google.guava:listenablefuture:jar:9999.0-empty-to-avoid-conflict-with-guava in the shaded jar.
+[INFO] Including org.checkerframework:checker-qual:jar:3.5.0 in the shaded jar.
+[INFO] Including com.google.protobuf:protobuf-java:jar:3.24.0 in the shaded jar.
+[INFO] Including io.grpc:grpc-netty-shaded:jar:1.56.0 in the shaded jar.
+[INFO] Including com.google.errorprone:error_prone_annotations:jar:2.18.0 in the shaded jar.
+[INFO] Including io.perfmark:perfmark-api:jar:0.26.0 in the shaded jar.
+[INFO] Including io.grpc:grpc-core:jar:1.56.0 in the shaded jar.
+[INFO] Including com.google.android:annotations:jar:4.1.1.4 in the shaded jar.
+[INFO] Including org.codehaus.mojo:animal-sniffer-annotations:jar:1.23 in the shaded jar.
+[INFO] Including io.grpc:grpc-protobuf:jar:1.56.0 in the shaded jar.
+[INFO] Including io.grpc:grpc-api:jar:1.56.0 in the shaded jar.
+[INFO] Including io.grpc:grpc-context:jar:1.56.0 in the shaded jar.
+[INFO] Including com.google.code.findbugs:jsr305:jar:3.0.2 in the shaded jar.
+[INFO] Including com.google.api.grpc:proto-google-common-protos:jar:2.17.0 in the shaded jar.
+[INFO] Including io.grpc:grpc-protobuf-lite:jar:1.56.0 in the shaded jar.
+[INFO] Including io.grpc:grpc-stub:jar:1.56.0 in the shaded jar.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] checker-qual-3.5.0.jar, grpc-netty-shaded-1.56.0.jar, slf4j-api-2.0.9.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/LICENSE.txt
+[WARNING] grpc-core-1.56.0.jar, grpc-util-1.59.0.jar define 65 overlapping classes: 
+[WARNING]   - io.grpc.util.AdvancedTlsX509KeyManager
+[WARNING]   - io.grpc.util.AdvancedTlsX509KeyManager$1
+[WARNING]   - io.grpc.util.AdvancedTlsX509KeyManager$Closeable
+[WARNING]   - io.grpc.util.AdvancedTlsX509KeyManager$KeyInfo
+[WARNING]   - io.grpc.util.AdvancedTlsX509KeyManager$LoadFilePathExecution
+[WARNING]   - io.grpc.util.AdvancedTlsX509KeyManager$UpdateResult
+[WARNING]   - io.grpc.util.AdvancedTlsX509TrustManager
+[WARNING]   - io.grpc.util.AdvancedTlsX509TrustManager$1
+[WARNING]   - io.grpc.util.AdvancedTlsX509TrustManager$Builder
+[WARNING]   - io.grpc.util.AdvancedTlsX509TrustManager$Closeable
+[WARNING]   - 55 more...
+[WARNING] httpclient5-5.2.1.jar, httpclient5-fluent-5.2.1.jar, httpcore5-5.2.jar, httpcore5-h2-5.2.jar, jackson-annotations-2.16.0.jar, jackson-core-2.16.0.jar, jackson-databind-2.16.0.jar define 2 overlapping resources: 
+[WARNING]   - META-INF/LICENSE
+[WARNING]   - META-INF/NOTICE
+[WARNING] httpclient5-5.2.1.jar, httpclient5-fluent-5.2.1.jar, httpcore5-5.2.jar, httpcore5-h2-5.2.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/DEPENDENCIES
+[WARNING] agrona-1.17.1.jar, akka-actor-typed_2.13-2.8.4.jar, akka-actor_2.13-2.8.4.jar, akka-cluster-tools_2.13-2.8.4.jar, akka-cluster-typed_2.13-2.8.4.jar, akka-cluster_2.13-2.8.4.jar, akka-coordination_2.13-2.8.4.jar, akka-distributed-data_2.13-2.8.4.jar, akka-http-core_2.13-10.5.2.jar, akka-http_2.13-10.5.2.jar, akka-parsing_2.13-10.5.2.jar, akka-pki_2.13-2.8.4.jar, akka-protobuf-v3_2.13-2.8.4.jar, akka-remote_2.13-2.8.4.jar, akka-slf4j_2.13-2.8.4.jar, akka-stream_2.13-2.8.4.jar, animal-sniffer-annotations-1.23.jar, annotations-4.1.1.4.jar, asm-9.2.jar, asm-analysis-9.2.jar, asm-commons-9.2.jar, asm-tree-9.2.jar, asm-util-9.2.jar, asn-one-0.6.0.jar, checker-qual-3.5.0.jar, client-1.7.0.jar, config-1.4.2.jar, dotenv-java-3.0.0.jar, error_prone_annotations-2.18.0.jar, failureaccess-1.0.1.jar, grpc-api-1.56.0.jar, grpc-context-1.56.0.jar, grpc-core-1.56.0.jar, grpc-netty-shaded-1.56.0.jar, grpc-protobuf-1.56.0.jar, grpc-protobuf-lite-1.56.0.jar, grpc-services-1.59.0.jar, grpc-stub-1.56.0.jar, grpc-util-1.59.0.jar, gson-2.10.1.jar, guava-30.1-jre.jar, httpclient5-5.2.1.jar, httpclient5-fluent-5.2.1.jar, httpcore5-5.2.jar, httpcore5-h2-5.2.jar, j2objc-annotations-2.8.jar, jackson-annotations-2.16.0.jar, jackson-core-2.16.0.jar, jackson-databind-2.16.0.jar, jffi-1.3.10-native.jar, jffi-1.3.10.jar, jnr-a64asm-1.0.0.jar, jnr-constants-0.10.4.jar, jnr-ffi-2.2.13.jar, jnr-x86asm-1.0.2.jar, jsr305-3.0.2.jar, legal-assistant-bot-1.0-SNAPSHOT.jar, listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar, lmdbjava-0.8.3.jar, logback-classic-1.4.11.jar, logback-core-1.4.11.jar, perfmark-api-0.26.0.jar, proto-google-common-protos-2.17.0.jar, protobuf-java-3.24.0.jar, protobuf-java-util-3.24.0.jar, reactive-streams-1.0.4.jar, scala-java8-compat_2.13-1.0.0.jar, scala-library-2.13.11.jar, slf4j-api-2.0.9.jar, ssl-config-core_2.13-0.6.1.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] grpc-core-1.56.0.jar, grpc-netty-shaded-1.56.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/services/io.grpc.NameResolverProvider
+[WARNING] akka-protobuf-v3_2.13-2.8.4.jar, protobuf-java-3.24.0.jar define 11 overlapping resources: 
+[WARNING]   - google/protobuf/any.proto
+[WARNING]   - google/protobuf/api.proto
+[WARNING]   - google/protobuf/descriptor.proto
+[WARNING]   - google/protobuf/duration.proto
+[WARNING]   - google/protobuf/empty.proto
+[WARNING]   - google/protobuf/field_mask.proto
+[WARNING]   - google/protobuf/source_context.proto
+[WARNING]   - google/protobuf/struct.proto
+[WARNING]   - google/protobuf/timestamp.proto
+[WARNING]   - google/protobuf/type.proto
+[WARNING]   - 1 more...
+[WARNING] gson-2.10.1.jar, jackson-core-2.16.0.jar, jackson-databind-2.16.0.jar, slf4j-api-2.0.9.jar define 1 overlapping classes: 
+[WARNING]   - META-INF.versions.9.module-info
+[WARNING] grpc-core-1.56.0.jar, grpc-services-1.59.0.jar, grpc-util-1.59.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/services/io.grpc.LoadBalancerProvider
+[WARNING] maven-shade-plugin has detected that some class files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the class is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Replacing original artifact with shaded artifact.
+[INFO] Replacing /Users/nehamanjunath/Downloads/finalProject 4/justifi/target/legal-assistant-bot-1.0-SNAPSHOT.jar with /Users/nehamanjunath/Downloads/finalProject 4/justifi/target/legal-assistant-bot-1.0-SNAPSHOT-shaded.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.561 s
+[INFO] Finished at: 2025-08-16T19:02:25-04:00
+[INFO] ------------------------------------------------------------------------
